@@ -41,8 +41,9 @@ This repository contains the reference implementation, the evaluated prototype b
 | File | What it is |
 |---|---|
 | `Figure1_System_architecture.png` | System architecture (manuscript Figure 1). |
-| `Figure3_Sankey_code_group_to_role.png` | Code group to role flow, generated from `03_code_group_by_role.csv` (manuscript Figure 3). |
-| `Figure5_Treemap_code_groups.png` | Code applications by code group, generated from `03_code_group_by_role.csv` (manuscript Figure 5). |
+| S1_WordFrequency_cloud.png | Word-frequency cloud across all 143 coded participant quotations (Supplementary Figure S1). |
+| S2_Treemap_code_groups.png | Code applications by code group, generated from 03_code_group_by_role.csv (Supplementary Figure S2). |
+| S3_Sankey_code_group_to_role.png | Code group to role flow, generated from 03_code_group_by_role.csv (Supplementary Figure S3). |
 
 ## Notes on the data
 
